@@ -30,7 +30,7 @@ main{max-width:1080px;margin:auto;padding:0 16px 28px;display:grid;gap:14px;just
 #panel{width:100%;max-width:520px}
 h2{font-size:21px;line-height:1.2;font-weight:900;margin:0 0 6px}
 p{margin:0 0 10px}
-.go{display:block;width:100%;min-height:54px;border:4px solid var(--ink);border-radius:18px;background:var(--red);color:#fff;font-weight:900;font-size:18px;box-shadow:0 5px 0 var(--ink);margin:12px 0 8px}#go:enabled{position:sticky;bottom:14px;z-index:2}
+.go{display:block;width:100%;min-height:54px;border:4px solid var(--ink);border-radius:18px;background:var(--red);color:#fff;font-weight:900;font-size:18px;box-shadow:0 5px 0 var(--ink);margin:12px 0 8px}#go{scroll-margin-bottom:14px}@media(max-width:679px){.scout #stage{height:min(52svh,calc(100svh - 425px),calc((100vw - 32px)*1.4167));min-height:230px}main{gap:10px}.lv{margin-bottom:8px}}
 .go:active{translate:0 4px;box-shadow:0 1px 0 var(--ink)}
 .go:disabled{background:#d9b04a;color:var(--ink);box-shadow:none;cursor:default}
 .row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
@@ -64,6 +64,7 @@ input{width:100%;min-height:46px;border:3px solid var(--ink);border-radius:14px;
 nav button:nth-child(n+4){grid-column:span 3}
 @media(min-width:680px){nav{grid-template-columns:repeat(5,minmax(0,1fr))}nav button,nav button:nth-child(n+4){grid-column:auto;min-height:44px}main{grid-template-columns:auto minmax(0,1fr);align-items:start;gap:26px;justify-items:stretch}#stage{height:min(calc(100svh - 130px),760px,64vw);position:sticky;top:12px}nav button{font-size:16px}#panel{max-width:none}}
 #home{display:grid;place-items:center;color:inherit}#home[hidden]{display:none}@media(max-width:479px){#home:not([hidden]){margin-right:auto}#home:not([hidden])+h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}}
+.yt{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:0 0 12px;border:3px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);font-weight:900;text-decoration:none}.yt svg{width:34px}
 </style></head><body>
 <header><a class="mini" id="home" href="../" aria-label="All games" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11.5 12 4l9 7.5M6 10v10h12V10"/></svg></a><h1>Ball Rivals</h1><span id="pts" aria-live="polite">0</span>
 <button class="mini" id="snd" aria-label="Sound"></button><label class="mini lang"><span id="code" aria-hidden="true"></span><select id="lang" aria-label="Language"></select></label></header>
